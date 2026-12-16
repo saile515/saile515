@@ -1,7 +1,7 @@
 # Hello, I am Elias Jörgensen 👋
 
 ## About
-I am an 20 year old developer from Sweden, currently working at SkyTech AB. I work mainly with web and system development. In addition to programming, I also enjoy listening to metal music and playing electric guitar.
+I am a 20 year old developer from Sweden, currently working at SkyTech AB. I work mainly with web and system development. In addition to programming, I also enjoy listening to metal music and playing electric guitar.
 
 You can contact me via my [email](mailto:elias.jorgensen2006@gmail.com) or on discord `saile515`.
 
@@ -13,7 +13,7 @@ You can contact me via my [email](mailto:elias.jorgensen2006@gmail.com) or on di
 | **IDE**           | VSCode, Neovim        |
 | **OS**            | Arch (btw) 	          |
 | **Case**          | snake_case            |
-| **Color Scheme**  | Nord                  |
+| **Color Scheme**  | High Contrast         |
 
 ## Projects
 *No particular order*
